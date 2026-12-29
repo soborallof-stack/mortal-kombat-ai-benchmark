@@ -1,0 +1,207 @@
+mode,mode_name,fighter_key,fighter_ru,fighter_en,p1_fights,p1_wins,p1_winrate_pct,p2_fights,p2_wins,p2_winrate_pct,side_delta_pp,total_fights,overall_winrate_pct,avg_match_rounds,avg_round_sec,fatality_pct,brutality_pct,source_url
+mkx_tg,Mortal Kombat X (FT5),sonya_blade,Соня Блейд,Sonya Blade,13059,11233,86.0,12523,4645,37.1,48.9,25582,62.1,6.98,32.4,28.7,21.9,https://mkradar.com/mortal-kombat-x
+mkx_tg,Mortal Kombat X (FT5),jacqui_briggs,Джэки Бриггс,Jacqueline Briggs,12087,9445,78.1,13187,4051,30.7,47.4,25274,53.4,7.05,31.3,30.9,17.7,https://mkradar.com/mortal-kombat-x
+mkx_tg,Mortal Kombat X (FT5),dvorah,Ди'Вора,D'Vorah,12243,9637,78.7,12930,4641,35.9,42.8,25173,56.7,7.21,33.1,27.1,13.0,https://mkradar.com/mortal-kombat-x
+mkx_tg,Mortal Kombat X (FT5),cassie_cage,Кэсси Кейдж,Cassie Cage,12944,11555,89.3,11645,6052,52.0,37.3,24589,71.6,6.91,29.8,33.2,19.4,https://mkradar.com/mortal-kombat-x
+mkx_tg,Mortal Kombat X (FT5),bo_rai_cho,Бо Рай Чо,Bo Rai Cho,9863,6500,65.9,12664,3848,30.4,35.5,22527,45.9,7.29,33.4,27.7,17.2,https://mkradar.com/mortal-kombat-x
+mkx_tg,Mortal Kombat X (FT5),kung_jin,Кунг Джин,Kung Jin,13988,10544,75.4,11939,4800,40.2,35.2,25927,59.2,7.15,30.9,30.2,15.4,https://mkradar.com/mortal-kombat-x
+mkx_tg,Mortal Kombat X (FT5),quan_chi,Куан Чи,Quan Chi,11139,6637,59.6,14176,3733,26.3,33.3,25315,41.0,7.3,32.3,27.3,13.8,https://mkradar.com/mortal-kombat-x
+mkx_tg,Mortal Kombat X (FT5),leatherface,Кожаное лицо,Leatherface,9980,6232,62.4,12273,4079,33.2,29.2,22253,46.3,7.29,35.0,26.6,17.2,https://mkradar.com/mortal-kombat-x
+mkx_tg,Mortal Kombat X (FT5),triborg,Триборг,Triborg,14238,7645,53.7,12978,3664,28.2,25.5,27216,41.6,7.3,35.9,27.1,20.3,https://mkradar.com/mortal-kombat-x
+mkx_tg,Mortal Kombat X (FT5),alien,Чужой,Alien,12647,7690,60.8,11889,4239,35.7,25.1,24536,48.6,7.35,37.5,25.1,17.9,https://mkradar.com/mortal-kombat-x
+mkx_tg,Mortal Kombat X (FT5),reptile,Рептилия,Reptile,11775,7872,66.9,14228,5972,42.0,24.9,26003,53.2,7.31,33.3,27.0,14.1,https://mkradar.com/mortal-kombat-x
+mkx_tg,Mortal Kombat X (FT5),kano,Кано,Kano,11976,7273,60.7,13771,5359,38.9,21.8,25747,49.1,7.35,29.6,25.3,12.6,https://mkradar.com/mortal-kombat-x
+mkx_tg,Mortal Kombat X (FT5),predator,Хищник,Predator,13255,7316,55.2,12357,4187,33.9,21.3,25612,44.9,7.35,32.3,27.5,15.1,https://mkradar.com/mortal-kombat-x
+mkx_tg,Mortal Kombat X (FT5),erron_black,Эррон Блэк,Erron Black,13819,7988,57.8,13625,5032,36.9,20.9,27444,47.4,7.36,31.0,26.3,14.6,https://mkradar.com/mortal-kombat-x
+mkx_tg,Mortal Kombat X (FT5),tremor,Тремор,Tremor,12801,7491,58.5,13565,5323,39.2,19.3,26366,48.6,7.36,30.6,26.5,15.4,https://mkradar.com/mortal-kombat-x
+mkx_tg,Mortal Kombat X (FT5),jax,Джакс,Jax,13728,9371,68.3,13927,7021,50.4,17.9,27655,59.3,7.31,27.7,29.5,13.7,https://mkradar.com/mortal-kombat-x
+mkx_tg,Mortal Kombat X (FT5),kotal_kahn,Коталь Кан,Kotal Kahn,11608,7351,63.3,13371,6093,45.6,17.7,24979,53.8,7.35,31.3,28.3,14.6,https://mkradar.com/mortal-kombat-x
+mkx_tg,Mortal Kombat X (FT5),tanya,Таня,Tanya,13172,7904,60.0,11941,5089,42.6,17.4,25113,51.7,7.3,32.0,26.2,13.8,https://mkradar.com/mortal-kombat-x
+mkx_tg,Mortal Kombat X (FT5),jason_voorhees,Джейсон Вурхиз,Jason Voorhees,14046,8874,63.2,13544,6272,46.3,16.9,27590,54.9,7.29,30.1,27.8,14.6,https://mkradar.com/mortal-kombat-x
+mkx_tg,Mortal Kombat X (FT5),shinnok,Шиннок,Shinnok,13153,7968,60.6,13673,5990,43.8,16.8,26826,52.0,7.38,29.7,26.5,13.4,https://mkradar.com/mortal-kombat-x
+mkx_tg,Mortal Kombat X (FT5),scorpion,Скорпион,Scorpion,15153,7572,50.0,12783,4359,34.1,15.9,27936,42.7,7.35,28.7,30.1,11.5,https://mkradar.com/mortal-kombat-x
+mkx_tg,Mortal Kombat X (FT5),ermac,Эрмак,Ermac,11858,7353,62.0,13041,6028,46.2,15.8,24899,53.7,7.34,34.4,25.2,13.2,https://mkradar.com/mortal-kombat-x
+mkx_tg,Mortal Kombat X (FT5),johnny_cage,Джонни Кейдж,Johnny Cage,13928,7436,53.4,13354,5156,38.6,14.8,27282,46.2,7.35,30.5,26.5,15.5,https://mkradar.com/mortal-kombat-x
+mkx_tg,Mortal Kombat X (FT5),takeda,Такеда Такахаши,Takeda Takahashi,13929,6033,43.3,13123,3855,29.4,13.9,27052,36.6,7.32,30.8,27.0,16.1,https://mkradar.com/mortal-kombat-x
+mkx_tg,Mortal Kombat X (FT5),mileena,Милина,Mileena,14237,8471,59.5,12498,5715,45.7,13.8,26735,53.1,7.35,29.0,31.2,11.2,https://mkradar.com/mortal-kombat-x
+mkx_tg,Mortal Kombat X (FT5),goro,Горо,Goro,12901,7883,61.1,13996,6796,48.6,12.5,26897,54.6,7.37,31.4,26.7,18.3,https://mkradar.com/mortal-kombat-x
+mkx_tg,Mortal Kombat X (FT5),ferra_torr,Ферра и Торр,Ferra & Torr,12325,8008,65.0,13585,7198,53.0,12.0,25910,58.7,7.35,29.6,24.8,16.3,https://mkradar.com/mortal-kombat-x
+mkx_tg,Mortal Kombat X (FT5),kenshi,Кенши,Kenshi,14564,7031,48.3,12748,4895,38.4,9.9,27312,43.7,7.34,29.3,27.5,14.8,https://mkradar.com/mortal-kombat-x
+mkx_tg,Mortal Kombat X (FT5),sub_zero,Саб-Зиро,Sub-Zero,13827,6653,48.1,12421,4752,38.3,9.8,26248,43.5,7.35,29.2,28.1,14.8,https://mkradar.com/mortal-kombat-x
+mkx_tg,Mortal Kombat X (FT5),liu_kang,Лю Кенг,Liu Kang,13794,8388,60.8,12682,6674,52.6,8.2,26476,56.9,7.36,27.4,31.7,8.9,https://mkradar.com/mortal-kombat-x
+mkx_tg,Mortal Kombat X (FT5),kung_lao,Кунг Лао,Kung Lao,14534,6668,45.9,13485,5213,38.7,7.2,28019,42.4,7.35,28.9,28.0,11.7,https://mkradar.com/mortal-kombat-x
+mkx_tg,Mortal Kombat X (FT5),raiden,Райдэн,Raiden,13530,5838,43.1,13563,4995,36.8,6.3,27093,40.0,7.31,30.6,29.0,13.1,https://mkradar.com/mortal-kombat-x
+mkx_tg,Mortal Kombat X (FT5),kitana,Китана,Kitana,14417,5690,39.5,13033,5242,40.2,-0.7,27450,39.8,7.32,30.7,27.0,16.0,https://mkradar.com/mortal-kombat-x
+mk11_ft5,Mortal Kombat 11 (FT5),shang_tsung,Шан Цзун,Shang Tsung,2344,1459,62.2,5408,4314,79.8,-17.6,7752,74.5,6.93,,,,https://mkradar.com/mortal-kombat-11
+mk11_ft5,Mortal Kombat 11 (FT5),shao_kahn,Шао Кан,Shao Kahn,4338,2583,59.5,9228,4144,44.9,14.6,13566,49.6,6.97,,,,https://mkradar.com/mortal-kombat-11
+mk11_ft5,Mortal Kombat 11 (FT5),frost,Фрост,Frost,5890,767,13.0,2781,759,27.3,-14.3,8671,17.6,6.85,,,,https://mkradar.com/mortal-kombat-11
+mk11_ft5,Mortal Kombat 11 (FT5),kabal,Кабал,Kabal,7118,4135,58.1,4544,2056,45.2,12.9,11662,53.1,7.01,,,,https://mkradar.com/mortal-kombat-11
+mk11_ft5,Mortal Kombat 11 (FT5),skarlet,Скарлет,Skarlet,5688,4257,74.8,2797,1751,62.6,12.2,8485,70.8,7.0,,,,https://mkradar.com/mortal-kombat-11
+mk11_ft5,Mortal Kombat 11 (FT5),johnny_cage,Джонни Кейдж,Johnny Cage,4591,1524,33.2,9006,4055,45.0,-11.8,13597,41.0,7.14,,,,https://mkradar.com/mortal-kombat-11
+mk11_ft5,Mortal Kombat 11 (FT5),jade,Джейд,Jade,6382,2008,31.5,5209,2254,43.3,-11.8,11591,36.8,7.2,,,,https://mkradar.com/mortal-kombat-11
+mk11_ft5,Mortal Kombat 11 (FT5),sheeva,Шива,Sheeva,7015,3513,50.1,8538,3275,38.4,11.7,15553,43.6,6.93,,,,https://mkradar.com/mortal-kombat-11
+mk11_ft5,Mortal Kombat 11 (FT5),raiden,Райдэн,Raiden,6228,2540,40.8,5924,3092,52.2,-11.4,12152,46.3,7.22,,,,https://mkradar.com/mortal-kombat-11
+mk11_ft5,Mortal Kombat 11 (FT5),robocop,Робокоп,Robocop,4751,2269,47.8,6307,2295,36.4,11.4,11058,41.3,7.09,,,,https://mkradar.com/mortal-kombat-11
+mk11_ft5,Mortal Kombat 11 (FT5),fujin,Фуджин,Fujin,15828,6653,42.0,7383,3914,53.0,-11.0,23211,45.5,6.93,,,,https://mkradar.com/mortal-kombat-11
+mk11_ft5,Mortal Kombat 11 (FT5),sonya_blade,Соня Блейд,Sonya Blade,7328,5386,73.5,6743,5693,84.4,-10.9,14071,78.7,6.7,,,,https://mkradar.com/mortal-kombat-11
+mk11_ft5,Mortal Kombat 11 (FT5),jacqui_briggs,Джэки Бриггс,Jacqueline Briggs,421,249,59.1,2811,1363,48.5,10.6,3232,49.9,7.43,,,,https://mkradar.com/mortal-kombat-11
+mk11_ft5,Mortal Kombat 11 (FT5),kung_lao,Кунг Лао,Kung Lao,9415,2540,27.0,6720,2476,36.8,-9.8,16135,31.1,7.0,,,,https://mkradar.com/mortal-kombat-11
+mk11_ft5,Mortal Kombat 11 (FT5),sub_zero,Саб-Зиро,Sub-Zero,2885,1645,57.0,9346,4447,47.6,9.4,12231,49.8,7.02,,,,https://mkradar.com/mortal-kombat-11
+mk11_ft5,Mortal Kombat 11 (FT5),kollector,Коллектор,Kollector,8650,5026,58.1,7391,4815,65.1,-7.0,16041,61.3,6.98,,,,https://mkradar.com/mortal-kombat-11
+mk11_ft5,Mortal Kombat 11 (FT5),spawn,Спаун,Spawn,4964,2910,58.6,6724,4398,65.4,-6.8,11688,62.5,7.07,,,,https://mkradar.com/mortal-kombat-11
+mk11_ft5,Mortal Kombat 11 (FT5),nightwolf,Ночной Волк,Nightwolf,7383,3052,41.3,3589,1253,34.9,6.4,10972,39.2,7.07,,,,https://mkradar.com/mortal-kombat-11
+mk11_ft5,Mortal Kombat 11 (FT5),scorpion,Скорпион,Scorpion,7350,1244,16.9,3405,360,10.6,6.3,10755,14.9,6.8,,,,https://mkradar.com/mortal-kombat-11
+mk11_ft5,Mortal Kombat 11 (FT5),terminator,Терминатор,The Terminator,10655,3480,32.7,7523,1999,26.6,6.1,18178,30.1,7.0,,,,https://mkradar.com/mortal-kombat-11
+mk11_ft5,Mortal Kombat 11 (FT5),erron_black,Эррон Блэк,Erron Black,8959,2567,28.7,6276,2123,33.8,-5.1,15235,30.8,7.0,,,,https://mkradar.com/mortal-kombat-11
+mk11_ft5,Mortal Kombat 11 (FT5),baraka,Барака,Baraka,3734,2832,75.8,5655,4055,71.7,4.1,9389,73.4,7.09,,,,https://mkradar.com/mortal-kombat-11
+mk11_ft5,Mortal Kombat 11 (FT5),sindel,Синдел,Sindel,6702,5594,83.5,5677,4515,79.5,4.0,12379,81.7,6.8,,,,https://mkradar.com/mortal-kombat-11
+mk11_ft5,Mortal Kombat 11 (FT5),cassie_cage,Кэсси Кейдж,Cassie Cage,2143,1248,58.2,10386,5661,54.5,3.7,12529,55.1,7.05,,,,https://mkradar.com/mortal-kombat-11
+mk11_ft5,Mortal Kombat 11 (FT5),noob_saibot,Нуб Сайбот,Noob Saibot,2619,2326,88.8,2125,1958,92.1,-3.3,4744,90.3,6.68,,,,https://mkradar.com/mortal-kombat-11
+mk11_ft5,Mortal Kombat 11 (FT5),geras,Герас,Geras,9442,5325,56.4,9738,5226,53.7,2.7,19180,55.0,7.16,,,,https://mkradar.com/mortal-kombat-11
+mk11_ft5,Mortal Kombat 11 (FT5),jax,Джакс,Jax,2085,638,30.6,2541,843,33.2,-2.6,4626,32.0,7.09,,,,https://mkradar.com/mortal-kombat-11
+mk11_ft5,Mortal Kombat 11 (FT5),kano,Кано,Kano,2960,1199,40.5,6364,2722,42.8,-2.3,9324,42.1,7.27,,,,https://mkradar.com/mortal-kombat-11
+mk11_ft5,Mortal Kombat 11 (FT5),kotal_kahn,Коталь Кан,Kotal Kahn,9639,5960,61.8,8312,4971,59.8,2.0,17951,60.9,6.92,,,,https://mkradar.com/mortal-kombat-11
+mk11_ft5,Mortal Kombat 11 (FT5),joker,Джокер,The Joker,2953,2011,68.1,4296,3000,69.8,-1.7,7249,69.1,7.06,,,,https://mkradar.com/mortal-kombat-11
+mk11_ft5,Mortal Kombat 11 (FT5),liu_kang,Лю Кенг,Liu Kang,9904,6913,69.8,5242,3618,69.0,0.8,15146,69.5,6.96,,,,https://mkradar.com/mortal-kombat-11
+mk11_ft5,Mortal Kombat 11 (FT5),kitana,Китана,Kitana,2800,917,32.8,5707,1888,33.1,-0.3,8507,33.0,6.98,,,,https://mkradar.com/mortal-kombat-11
+mk11_ft5,Mortal Kombat 11 (FT5),dvorah,Ди'Вора,D'Vorah,4447,204,4.6,3075,148,4.8,-0.2,7522,4.7,6.32,,,,https://mkradar.com/mortal-kombat-11
+mk11_ft5,Mortal Kombat 11 (FT5),cetrion,Цетрион,Cetrion,7807,5215,66.8,8647,5788,66.9,-0.1,16454,66.9,7.05,,,,https://mkradar.com/mortal-kombat-11
+mk11_bo3,Mortal Kombat 11 BO3,sheeva,Шива,Sheeva,7270,3462,47.6,8053,3082,38.3,9.3,15323,42.7,2.4,,,,https://mkradar.com/mortal-kombat-11-bo3
+mk11_bo3,Mortal Kombat 11 BO3,kitana,Китана,Kitana,7226,2231,30.9,7823,2972,38.0,-7.1,15049,34.6,2.42,,,,https://mkradar.com/mortal-kombat-11-bo3
+mk11_bo3,Mortal Kombat 11 BO3,robocop,Робокоп,Robocop,7631,3738,49.0,7268,3072,42.3,6.7,14899,45.7,2.43,,,,https://mkradar.com/mortal-kombat-11-bo3
+mk11_bo3,Mortal Kombat 11 BO3,sonya_blade,Соня Блейд,Sonya Blade,8249,6212,75.3,8022,6566,81.8,-6.5,16271,78.5,2.38,,,,https://mkradar.com/mortal-kombat-11-bo3
+mk11_bo3,Mortal Kombat 11 BO3,sindel,Синдел,Sindel,8087,6489,80.2,7823,5843,74.7,5.5,15910,77.5,2.37,,,,https://mkradar.com/mortal-kombat-11-bo3
+mk11_bo3,Mortal Kombat 11 BO3,kung_lao,Кунг Лао,Kung Lao,9363,3102,33.1,6915,2658,38.4,-5.3,16278,35.4,2.44,,,,https://mkradar.com/mortal-kombat-11-bo3
+mk11_bo3,Mortal Kombat 11 BO3,jax,Джакс,Jax,6885,2071,30.1,6546,2302,35.2,-5.1,13431,32.6,2.4,,,,https://mkradar.com/mortal-kombat-11-bo3
+mk11_bo3,Mortal Kombat 11 BO3,kabal,Кабал,Kabal,9004,5378,59.7,7598,4168,54.9,4.8,16602,57.5,2.46,,,,https://mkradar.com/mortal-kombat-11-bo3
+mk11_bo3,Mortal Kombat 11 BO3,fujin,Фуджин,Fujin,10284,5129,49.9,8778,4779,54.4,-4.5,19062,52.0,2.43,,,,https://mkradar.com/mortal-kombat-11-bo3
+mk11_bo3,Mortal Kombat 11 BO3,noob_saibot,Нуб Сайбот,Noob Saibot,5625,4687,83.3,4752,4148,87.3,-4.0,10377,85.1,2.32,,,,https://mkradar.com/mortal-kombat-11-bo3
+mk11_bo3,Mortal Kombat 11 BO3,spawn,Спаун,Spawn,8281,5399,65.2,8451,5823,68.9,-3.7,16732,67.1,2.43,,,,https://mkradar.com/mortal-kombat-11-bo3
+mk11_bo3,Mortal Kombat 11 BO3,nightwolf,Ночной Волк,Nightwolf,8176,2413,29.5,6059,1563,25.8,3.7,14235,27.9,2.38,,,,https://mkradar.com/mortal-kombat-11-bo3
+mk11_bo3,Mortal Kombat 11 BO3,erron_black,Эррон Блэк,Erron Black,9053,3038,33.6,8650,3221,37.2,-3.6,17703,35.4,2.43,,,,https://mkradar.com/mortal-kombat-11-bo3
+mk11_bo3,Mortal Kombat 11 BO3,terminator,Терминатор,The Terminator,9305,3312,35.6,8354,3206,38.4,-2.8,17659,36.9,2.46,,,,https://mkradar.com/mortal-kombat-11-bo3
+mk11_bo3,Mortal Kombat 11 BO3,dvorah,Ди'Вора,D'Vorah,8200,1372,16.7,7505,1442,19.2,-2.5,15705,17.9,2.37,,,,https://mkradar.com/mortal-kombat-11-bo3
+mk11_bo3,Mortal Kombat 11 BO3,baraka,Барака,Baraka,6127,4909,80.1,8189,6758,82.5,-2.4,14316,81.5,2.38,,,,https://mkradar.com/mortal-kombat-11-bo3
+mk11_bo3,Mortal Kombat 11 BO3,scorpion,Скорпион,Scorpion,9994,2028,20.3,6598,1187,18.0,2.3,16592,19.4,2.4,,,,https://mkradar.com/mortal-kombat-11-bo3
+mk11_bo3,Mortal Kombat 11 BO3,cetrion,Цетрион,Cetrion,7544,4762,63.1,8758,5724,65.4,-2.3,16302,64.3,2.45,,,,https://mkradar.com/mortal-kombat-11-bo3
+mk11_bo3,Mortal Kombat 11 BO3,cassie_cage,Кэсси Кейдж,Cassie Cage,4746,2720,57.3,8454,4646,55.0,2.3,13200,55.8,2.44,,,,https://mkradar.com/mortal-kombat-11-bo3
+mk11_bo3,Mortal Kombat 11 BO3,sub_zero,Саб-Зиро,Sub-Zero,8911,3464,38.9,9759,3594,36.8,2.1,18670,37.8,2.41,,,,https://mkradar.com/mortal-kombat-11-bo3
+mk11_bo3,Mortal Kombat 11 BO3,shao_kahn,Шао Кан,Shao Kahn,5309,2905,54.7,8132,4296,52.8,1.9,13441,53.6,2.44,,,,https://mkradar.com/mortal-kombat-11-bo3
+mk11_bo3,Mortal Kombat 11 BO3,frost,Фрост,Frost,7633,1712,22.4,6682,1613,24.1,-1.7,14315,23.2,2.37,,,,https://mkradar.com/mortal-kombat-11-bo3
+mk11_bo3,Mortal Kombat 11 BO3,geras,Герас,Geras,8556,4214,49.3,9208,4397,47.8,1.5,17764,48.5,2.44,,,,https://mkradar.com/mortal-kombat-11-bo3
+mk11_bo3,Mortal Kombat 11 BO3,johnny_cage,Джонни Кейдж,Johnny Cage,8180,2955,36.1,8998,3375,37.5,-1.4,17178,36.8,2.46,,,,https://mkradar.com/mortal-kombat-11-bo3
+mk11_bo3,Mortal Kombat 11 BO3,jade,Джейд,Jade,8204,2439,29.7,7986,2271,28.4,1.3,16190,29.1,2.39,,,,https://mkradar.com/mortal-kombat-11-bo3
+mk11_bo3,Mortal Kombat 11 BO3,skarlet,Скарлет,Skarlet,8372,6602,78.9,6870,5341,77.7,1.2,15242,78.4,2.4,,,,https://mkradar.com/mortal-kombat-11-bo3
+mk11_bo3,Mortal Kombat 11 BO3,kollector,Коллектор,Kollector,7789,4601,59.1,8180,4906,60.0,-0.9,15969,59.5,2.45,,,,https://mkradar.com/mortal-kombat-11-bo3
+mk11_bo3,Mortal Kombat 11 BO3,kano,Кано,Kano,6372,2336,36.7,6934,2610,37.6,-0.9,13306,37.2,2.42,,,,https://mkradar.com/mortal-kombat-11-bo3
+mk11_bo3,Mortal Kombat 11 BO3,jacqui_briggs,Джэки Бриггс,Jacqueline Briggs,2692,1930,71.7,5513,3907,70.9,0.8,8205,71.1,2.41,,,,https://mkradar.com/mortal-kombat-11-bo3
+mk11_bo3,Mortal Kombat 11 BO3,kotal_kahn,Коталь Кан,Kotal Kahn,9716,5706,58.7,9011,5351,59.4,-0.7,18727,59.0,2.39,,,,https://mkradar.com/mortal-kombat-11-bo3
+mk11_bo3,Mortal Kombat 11 BO3,liu_kang,Лю Кенг,Liu Kang,9064,5485,60.5,9412,5634,59.9,0.6,18476,60.2,2.44,,,,https://mkradar.com/mortal-kombat-11-bo3
+mk11_bo3,Mortal Kombat 11 BO3,raiden,Райдэн,Raiden,7070,2745,38.8,6522,2493,38.2,0.6,13592,38.5,2.42,,,,https://mkradar.com/mortal-kombat-11-bo3
+mk11_bo3,Mortal Kombat 11 BO3,shang_tsung,Шан Цзун,Shang Tsung,7162,5109,71.3,7351,5205,70.8,0.5,14513,71.1,2.41,,,,https://mkradar.com/mortal-kombat-11-bo3
+mk11_bo3,Mortal Kombat 11 BO3,joker,Джокер,The Joker,6163,4397,71.3,7089,5038,71.1,0.2,13252,71.2,2.4,,,,https://mkradar.com/mortal-kombat-11-bo3
+mk11_xxl,Mortal Kombat 11 XXL (FT5),jax,Джакс,Jax,1586,346,21.8,2015,832,41.3,-19.5,3601,32.7,6.84,,,,https://mkradar.com/mortal-kombat-11-xxl
+mk11_xxl,Mortal Kombat 11 XXL (FT5),shang_tsung,Шан Цзун,Shang Tsung,2034,1255,61.7,2946,2360,80.1,-18.4,4980,72.6,6.61,,,,https://mkradar.com/mortal-kombat-11-xxl
+mk11_xxl,Mortal Kombat 11 XXL (FT5),nightwolf,Ночной Волк,Nightwolf,3325,1040,31.3,2110,323,15.3,16.0,5435,25.1,6.45,,,,https://mkradar.com/mortal-kombat-11-xxl
+mk11_xxl,Mortal Kombat 11 XXL (FT5),cassie_cage,Кэсси Кейдж,Cassie Cage,1397,993,71.1,4161,2356,56.6,14.5,5558,60.3,6.77,,,,https://mkradar.com/mortal-kombat-11-xxl
+mk11_xxl,Mortal Kombat 11 XXL (FT5),spawn,Спаун,Spawn,3087,1901,61.6,3866,2858,73.9,-12.3,6953,68.4,6.62,,,,https://mkradar.com/mortal-kombat-11-xxl
+mk11_xxl,Mortal Kombat 11 XXL (FT5),liu_kang,Лю Кенг,Liu Kang,3895,2409,61.8,3633,2681,73.8,-12.0,7528,67.6,6.64,,,,https://mkradar.com/mortal-kombat-11-xxl
+mk11_xxl,Mortal Kombat 11 XXL (FT5),johnny_cage,Джонни Кейдж,Johnny Cage,3136,858,27.4,4388,1666,38.0,-10.6,7524,33.5,6.76,,,,https://mkradar.com/mortal-kombat-11-xxl
+mk11_xxl,Mortal Kombat 11 XXL (FT5),sheeva,Шива,Sheeva,2893,1335,46.1,3821,1405,36.8,9.3,6714,40.8,6.48,,,,https://mkradar.com/mortal-kombat-11-xxl
+mk11_xxl,Mortal Kombat 11 XXL (FT5),skarlet,Скарлет,Skarlet,2605,2249,86.3,1598,1243,77.8,8.5,4203,83.1,6.4,,,,https://mkradar.com/mortal-kombat-11-xxl
+mk11_xxl,Mortal Kombat 11 XXL (FT5),sub_zero,Саб-Зиро,Sub-Zero,2680,1148,42.8,4603,1597,34.7,8.1,7283,37.7,6.7,,,,https://mkradar.com/mortal-kombat-11-xxl
+mk11_xxl,Mortal Kombat 11 XXL (FT5),sonya_blade,Соня Блейд,Sonya Blade,3267,2535,77.6,3018,2572,85.2,-7.6,6285,81.3,6.26,,,,https://mkradar.com/mortal-kombat-11-xxl
+mk11_xxl,Mortal Kombat 11 XXL (FT5),kano,Кано,Kano,1881,553,29.4,3212,1175,36.6,-7.2,5093,33.9,6.76,,,,https://mkradar.com/mortal-kombat-11-xxl
+mk11_xxl,Mortal Kombat 11 XXL (FT5),shao_kahn,Шао Кан,Shao Kahn,2334,1477,63.3,4146,2332,56.2,7.1,6480,58.8,6.71,,,,https://mkradar.com/mortal-kombat-11-xxl
+mk11_xxl,Mortal Kombat 11 XXL (FT5),kung_lao,Кунг Лао,Kung Lao,4559,1206,26.5,2712,907,33.4,-6.9,7271,29.1,6.6,,,,https://mkradar.com/mortal-kombat-11-xxl
+mk11_xxl,Mortal Kombat 11 XXL (FT5),fujin,Фуджин,Fujin,5802,2776,47.8,3474,1893,54.5,-6.7,9276,50.3,6.67,,,,https://mkradar.com/mortal-kombat-11-xxl
+mk11_xxl,Mortal Kombat 11 XXL (FT5),kabal,Кабал,Kabal,4112,2706,65.8,2508,1484,59.2,6.6,6620,63.3,6.57,,,,https://mkradar.com/mortal-kombat-11-xxl
+mk11_xxl,Mortal Kombat 11 XXL (FT5),raiden,Райдэн,Raiden,2921,1041,35.6,2849,1186,41.6,-6.0,5770,38.6,6.92,,,,https://mkradar.com/mortal-kombat-11-xxl
+mk11_xxl,Mortal Kombat 11 XXL (FT5),sindel,Синдел,Sindel,3357,3061,91.2,2387,2039,85.4,5.8,5744,88.8,6.26,,,,https://mkradar.com/mortal-kombat-11-xxl
+mk11_xxl,Mortal Kombat 11 XXL (FT5),frost,Фрост,Frost,2903,396,13.6,2745,526,19.2,-5.6,5648,16.3,6.54,,,,https://mkradar.com/mortal-kombat-11-xxl
+mk11_xxl,Mortal Kombat 11 XXL (FT5),kitana,Китана,Kitana,2068,683,33.0,2662,1017,38.2,-5.2,4730,35.9,6.68,,,,https://mkradar.com/mortal-kombat-11-xxl
+mk11_xxl,Mortal Kombat 11 XXL (FT5),robocop,Робокоп,Robocop,2906,1323,45.5,2782,1152,41.4,4.1,5688,43.5,6.8,,,,https://mkradar.com/mortal-kombat-11-xxl
+mk11_xxl,Mortal Kombat 11 XXL (FT5),noob_saibot,Нуб Сайбот,Noob Saibot,1325,1243,93.8,1210,1089,90.0,3.8,2535,92.0,6.05,,,,https://mkradar.com/mortal-kombat-11-xxl
+mk11_xxl,Mortal Kombat 11 XXL (FT5),kollector,Коллектор,Kollector,3176,1900,59.8,3187,2017,63.3,-3.5,6363,61.6,6.66,,,,https://mkradar.com/mortal-kombat-11-xxl
+mk11_xxl,Mortal Kombat 11 XXL (FT5),jade,Джейд,Jade,2906,705,24.3,2263,496,21.9,2.4,5169,23.2,6.76,,,,https://mkradar.com/mortal-kombat-11-xxl
+mk11_xxl,Mortal Kombat 11 XXL (FT5),terminator,Терминатор,The Terminator,5083,1550,30.5,3514,1135,32.3,-1.8,8597,31.2,6.68,,,,https://mkradar.com/mortal-kombat-11-xxl
+mk11_xxl,Mortal Kombat 11 XXL (FT5),erron_black,Эррон Блэк,Erron Black,3879,1073,27.7,3582,1050,29.3,-1.6,7461,28.5,6.8,,,,https://mkradar.com/mortal-kombat-11-xxl
+mk11_xxl,Mortal Kombat 11 XXL (FT5),scorpion,Скорпион,Scorpion,3976,430,10.8,1951,181,9.3,1.5,5927,10.3,6.3,,,,https://mkradar.com/mortal-kombat-11-xxl
+mk11_xxl,Mortal Kombat 11 XXL (FT5),joker,Джокер,The Joker,2446,1836,75.1,2859,2191,76.6,-1.5,5305,75.9,6.52,,,,https://mkradar.com/mortal-kombat-11-xxl
+mk11_xxl,Mortal Kombat 11 XXL (FT5),baraka,Барака,Baraka,2033,1786,87.9,2749,2374,86.4,1.5,4782,87.0,6.34,,,,https://mkradar.com/mortal-kombat-11-xxl
+mk11_xxl,Mortal Kombat 11 XXL (FT5),jacqui_briggs,Джэки Бриггс,Jacqueline Briggs,518,327,63.1,1759,1128,64.1,-1.0,2277,63.9,6.65,,,,https://mkradar.com/mortal-kombat-11-xxl
+mk11_xxl,Mortal Kombat 11 XXL (FT5),geras,Герас,Geras,4099,2219,54.1,4141,2208,53.3,0.8,8240,53.7,6.81,,,,https://mkradar.com/mortal-kombat-11-xxl
+mk11_xxl,Mortal Kombat 11 XXL (FT5),kotal_kahn,Коталь Кан,Kotal Kahn,4494,2843,63.3,4204,2642,62.8,0.5,8698,63.1,6.5,,,,https://mkradar.com/mortal-kombat-11-xxl
+mk11_xxl,Mortal Kombat 11 XXL (FT5),dvorah,Ди'Вора,D'Vorah,2748,182,6.6,1683,104,6.2,0.4,4431,6.5,6.24,,,,https://mkradar.com/mortal-kombat-11-xxl
+mk11_xxl,Mortal Kombat 11 XXL (FT5),cetrion,Цетрион,Cetrion,3528,2441,69.2,4221,2914,69.0,0.2,7749,69.1,6.58,,,,https://mkradar.com/mortal-kombat-11-xxl
+mk1,Mortal Kombat 1 (FT5),kung_lao,Кунг Лао,Kung Lao,11860,10078,85.0,11849,3744,31.6,53.4,23709,58.3,6.77,,,,https://mkradar.com/mortal-kombat-1
+mk1,Mortal Kombat 1 (FT5),nitara,Нитара,Nitara,9903,8664,87.5,9380,3518,37.5,50.0,19283,63.2,6.54,,,,https://mkradar.com/mortal-kombat-1
+mk1,Mortal Kombat 1 (FT5),kitana,Китана,Kitana,6847,3018,44.1,5357,532,9.9,34.2,12204,29.1,6.52,,,,https://mkradar.com/mortal-kombat-1
+mk1,Mortal Kombat 1 (FT5),raiden,Райдэн,Raiden,17390,10803,62.1,16194,5253,32.4,29.7,33584,47.8,7.14,,,,https://mkradar.com/mortal-kombat-1
+mk1,Mortal Kombat 1 (FT5),shang_tsung,Шан Цзун,Shang Tsung,5352,2586,48.3,8025,1625,20.2,28.1,13377,31.5,7.23,,,,https://mkradar.com/mortal-kombat-1
+mk1,Mortal Kombat 1 (FT5),liu_kang,Лю Кенг,Liu Kang,14520,9519,65.6,14308,5627,39.3,26.3,28828,52.5,6.82,,,,https://mkradar.com/mortal-kombat-1
+mk1,Mortal Kombat 1 (FT5),mileena,Милина,Mileena,13031,6476,49.7,13377,3359,25.1,24.6,26408,37.2,7.1,,,,https://mkradar.com/mortal-kombat-1
+mk1,Mortal Kombat 1 (FT5),baraka,Барака,Baraka,20066,12963,64.6,17231,7110,41.3,23.3,37297,53.8,7.18,,,,https://mkradar.com/mortal-kombat-1
+mk1,Mortal Kombat 1 (FT5),johnny_cage,Джонни Кейдж,Johnny Cage,20061,15010,74.8,17390,9683,55.7,19.1,37451,65.9,7.16,,,,https://mkradar.com/mortal-kombat-1
+mk1,Mortal Kombat 1 (FT5),smoke,Смоук,Smoke,11634,9105,78.3,14224,8462,59.5,18.8,25858,67.9,7.13,,,,https://mkradar.com/mortal-kombat-1
+mk1,Mortal Kombat 1 (FT5),reptile,Рептилия,Reptile,17383,10864,62.5,16046,7368,45.9,16.6,33429,54.5,7.3,,,,https://mkradar.com/mortal-kombat-1
+mk1,Mortal Kombat 1 (FT5),general_shao,Генерал Шао,General Shao,10420,4777,45.8,13368,3951,29.6,16.2,23788,36.7,7.01,,,,https://mkradar.com/mortal-kombat-1
+mk1,Mortal Kombat 1 (FT5),sindel,Синдел,Sindel,9899,4545,45.9,8302,2486,29.9,16.0,18201,38.6,7.25,,,,https://mkradar.com/mortal-kombat-1
+mk1,Mortal Kombat 1 (FT5),sub_zero,Саб-Зиро,Sub-Zero,17398,10408,59.8,14595,6858,47.0,12.8,31993,54.0,7.32,,,,https://mkradar.com/mortal-kombat-1
+mk1,Mortal Kombat 1 (FT5),kenshi,Кенши,Kenshi,9365,3734,39.9,14723,5777,39.2,0.7,24088,39.5,7.18,,,,https://mkradar.com/mortal-kombat-1
+mk1,Mortal Kombat 1 (FT5),scorpion,Скорпион,Scorpion,12323,4595,37.3,13083,4954,37.9,-0.6,25406,37.6,7.13,,,,https://mkradar.com/mortal-kombat-1
+mk3,Mortal Kombat 3 (FT5),sonya_blade,Соня Блейд,Sonya Blade,6450,2665,41.3,6499,4079,62.8,-21.5,12949,52.1,7.35,,,,https://mkradar.com/mortal-kombat-3
+mk3,Mortal Kombat 3 (FT5),sheeva,Шива,Sheeva,6485,3203,49.4,6310,4468,70.8,-21.4,12795,60.0,7.29,,,,https://mkradar.com/mortal-kombat-3
+mk3,Mortal Kombat 3 (FT5),sektor,Сектор,Sektor,6553,3450,52.6,6435,4698,73.0,-20.4,12988,62.7,7.31,,,,https://mkradar.com/mortal-kombat-3
+mk3,Mortal Kombat 3 (FT5),liu_kang,Лю Кенг,Liu Kang,6488,3430,52.9,6463,4676,72.4,-19.5,12951,62.6,7.32,,,,https://mkradar.com/mortal-kombat-3
+mk3,Mortal Kombat 3 (FT5),scorpion,Скорпион,Scorpion,6416,1935,30.2,6496,3211,49.4,-19.2,12912,39.9,7.3,,,,https://mkradar.com/mortal-kombat-3
+mk3,Mortal Kombat 3 (FT5),cyrax,Сайракс,Cyrax,6565,1670,25.4,6495,2879,44.3,-18.9,13060,34.8,7.28,,,,https://mkradar.com/mortal-kombat-3
+mk3,Mortal Kombat 3 (FT5),sindel,Синдел,Sindel,6596,2235,33.9,6485,3420,52.7,-18.8,13081,43.2,7.4,,,,https://mkradar.com/mortal-kombat-3
+mk3,Mortal Kombat 3 (FT5),kung_lao,Кунг Лао,Kung Lao,6451,1852,28.7,6333,3003,47.4,-18.7,12784,38.0,7.35,,,,https://mkradar.com/mortal-kombat-3
+mk3,Mortal Kombat 3 (FT5),ermac,Эрмак,Ermac,6385,1390,21.8,6486,2602,40.1,-18.3,12871,31.0,7.22,,,,https://mkradar.com/mortal-kombat-3
+mk3,Mortal Kombat 3 (FT5),stryker,Страйкер,Stryker,6435,3304,51.3,6538,4521,69.1,-17.8,12973,60.3,7.38,,,,https://mkradar.com/mortal-kombat-3
+mk3,Mortal Kombat 3 (FT5),johnny_cage,Джонни Кейдж,Johnny Cage,6477,3420,52.8,6435,4542,70.6,-17.8,12912,61.7,7.36,,,,https://mkradar.com/mortal-kombat-3
+mk3,Mortal Kombat 3 (FT5),kabal,Кабал,Kabal,6417,2331,36.3,6398,3459,54.1,-17.8,12815,45.2,7.39,,,,https://mkradar.com/mortal-kombat-3
+mk3,Mortal Kombat 3 (FT5),reptile,Рептилия,Reptile,6651,2330,35.0,6027,3167,52.5,-17.5,12678,43.4,7.39,,,,https://mkradar.com/mortal-kombat-3
+mk3,Mortal Kombat 3 (FT5),quan_chi,Куан Чи,Quan Chi,6559,2713,41.4,6505,3818,58.7,-17.3,13064,50.0,7.43,,,,https://mkradar.com/mortal-kombat-3
+mk3,Mortal Kombat 3 (FT5),jade,Джейд,Jade,6471,3325,51.4,6626,4535,68.4,-17.0,13097,60.0,7.34,,,,https://mkradar.com/mortal-kombat-3
+mk3,Mortal Kombat 3 (FT5),reiko,Рейко,Reiko,6572,2322,35.3,6554,3419,52.2,-16.9,13126,43.7,7.35,,,,https://mkradar.com/mortal-kombat-3
+mk3,Mortal Kombat 3 (FT5),noob_saibot,Нуб Сайбот,Noob Saibot,6431,1556,24.2,6464,2635,40.8,-16.6,12895,32.5,7.24,,,,https://mkradar.com/mortal-kombat-3
+mk3,Mortal Kombat 3 (FT5),jax,Джакс,Jax,6452,2880,44.6,6453,3938,61.0,-16.4,12905,52.8,7.43,,,,https://mkradar.com/mortal-kombat-3
+mk3,Mortal Kombat 3 (FT5),kitana,Китана,Kitana,6413,4114,64.2,6498,5229,80.5,-16.3,12911,72.4,7.18,,,,https://mkradar.com/mortal-kombat-3
+mk3,Mortal Kombat 3 (FT5),raiden,Райдэн,Raiden,6386,2081,32.6,6413,3133,48.9,-16.3,12799,40.7,7.33,,,,https://mkradar.com/mortal-kombat-3
+mk3,Mortal Kombat 3 (FT5),mileena,Милина,Mileena,6460,3032,46.9,6498,4099,63.1,-16.2,12958,55.0,7.39,,,,https://mkradar.com/mortal-kombat-3
+mk3,Mortal Kombat 3 (FT5),rain,Рейн,Rain,6458,2194,34.0,6434,3233,50.2,-16.2,12892,42.1,7.36,,,,https://mkradar.com/mortal-kombat-3
+mk3,Mortal Kombat 3 (FT5),sub_zero,Саб-Зиро,Sub-Zero,6483,4196,64.7,6557,5271,80.4,-15.7,13040,72.6,7.21,,,,https://mkradar.com/mortal-kombat-3
+mk3,Mortal Kombat 3 (FT5),nightwolf,Ночной Волк,Nightwolf,6117,3604,58.9,6417,4776,74.4,-15.5,12534,66.9,7.28,,,,https://mkradar.com/mortal-kombat-3
+mk3,Mortal Kombat 3 (FT5),fujin,Фуджин,Fujin,6474,4080,63.0,6329,4915,77.7,-14.7,12803,70.3,7.25,,,,https://mkradar.com/mortal-kombat-3
+mk3,Mortal Kombat 3 (FT5),shang_tsung,Шан Цзун,Shang Tsung,6544,3152,48.2,6466,4003,61.9,-13.7,13010,55.0,7.38,,,,https://mkradar.com/mortal-kombat-3
+mk3,Mortal Kombat 3 (FT5),tanya,Таня,Tanya,6436,1493,23.2,6343,2333,36.8,-13.6,12779,29.9,7.23,,,,https://mkradar.com/mortal-kombat-3
+mk3,Mortal Kombat 3 (FT5),baraka,Барака,Baraka,6442,3529,54.8,6461,4396,68.0,-13.2,12903,61.4,7.33,,,,https://mkradar.com/mortal-kombat-3
+mk3,Mortal Kombat 3 (FT5),shinnok,Шиннок,Shinnok,6302,1120,17.8,6391,1967,30.8,-13.0,12693,24.3,7.21,,,,https://mkradar.com/mortal-kombat-3
+mk3,Mortal Kombat 3 (FT5),kano,Кано,Kano,6281,736,11.7,6529,1569,24.0,-12.3,12810,18.0,6.93,,,,https://mkradar.com/mortal-kombat-3
+mk3,Mortal Kombat 3 (FT5),smoke,Смоук,Smoke,6422,5282,82.2,6638,6141,92.5,-10.3,13060,87.5,6.81,,,,https://mkradar.com/mortal-kombat-3
+mk3,Mortal Kombat 3 (FT5),jarek,Джарек,Jarek,6358,1648,25.9,6454,2023,31.3,-5.4,12812,28.7,7.2,,,,https://mkradar.com/mortal-kombat-3
+mkx_tourn,Mortal Kombat X Tournament (1R),sonya_blade,Соня Блейд,Sonya Blade,38894,26734,68.7,39250,17575,44.8,23.9,78144,56.7,,31.5,30.3,19.7,https://mkradar.com/mortal-kombat-x-turnir
+mkx_tourn,Mortal Kombat X Tournament (1R),cassie_cage,Кэсси Кейдж,Cassie Cage,40463,29393,72.6,40901,20918,51.1,21.5,81364,61.8,,29.0,35.0,17.5,https://mkradar.com/mortal-kombat-x-turnir
+mkx_tourn,Mortal Kombat X Tournament (1R),kung_jin,Кунг Джин,Kung Jin,37453,23099,61.7,37687,16524,43.8,17.9,75140,52.7,,30.5,32.7,14.2,https://mkradar.com/mortal-kombat-x-turnir
+mkx_tourn,Mortal Kombat X Tournament (1R),triborg,Триборг,Triborg,34035,17692,52.0,34503,12493,36.2,15.8,68538,44.0,,35.8,30.6,18.4,https://mkradar.com/mortal-kombat-x-turnir
+mkx_tourn,Mortal Kombat X Tournament (1R),erron_black,Эррон Блэк,Erron Black,35921,19440,54.1,35790,15110,42.2,11.9,71711,48.2,,30.2,29.3,13.5,https://mkradar.com/mortal-kombat-x-turnir
+mkx_tourn,Mortal Kombat X Tournament (1R),reptile,Рептилия,Reptile,36760,20725,56.4,36793,16952,46.1,10.3,73553,51.2,,32.4,28.9,12.8,https://mkradar.com/mortal-kombat-x-turnir
+mkx_tourn,Mortal Kombat X Tournament (1R),kotal_kahn,Коталь Кан,Kotal Kahn,37120,20964,56.5,37168,17671,47.5,9.0,74288,52.0,,30.8,31.0,12.5,https://mkradar.com/mortal-kombat-x-turnir
+mkx_tourn,Mortal Kombat X Tournament (1R),mileena,Милина,Mileena,36790,19973,54.3,36627,16916,46.2,8.1,73417,50.2,,28.1,34.5,9.7,https://mkradar.com/mortal-kombat-x-turnir
+mkx_tourn,Mortal Kombat X Tournament (1R),kano,Кано,Kano,36709,19817,54.0,36104,16583,45.9,8.1,72813,50.0,,29.1,28.7,11.4,https://mkradar.com/mortal-kombat-x-turnir
+mkx_tourn,Mortal Kombat X Tournament (1R),jason_voorhees,Джейсон Вурхиз,Jason Voorhees,37739,21376,56.6,37215,18227,49.0,7.6,74954,52.8,,29.6,30.0,13.5,https://mkradar.com/mortal-kombat-x-turnir
+mkx_tourn,Mortal Kombat X Tournament (1R),shinnok,Шиннок,Shinnok,36669,19991,54.5,36965,17391,47.0,7.5,73634,50.8,,29.4,29.1,11.7,https://mkradar.com/mortal-kombat-x-turnir
+mkx_tourn,Mortal Kombat X Tournament (1R),goro,Горо,Goro,36770,20088,54.6,36974,17442,47.2,7.4,73744,50.9,,30.9,28.1,16.9,https://mkradar.com/mortal-kombat-x-turnir
+mkx_tourn,Mortal Kombat X Tournament (1R),takeda,Такеда Такахаши,Takeda Takahashi,34400,16235,47.2,34024,13777,40.5,6.7,68424,43.9,,30.1,30.2,14.8,https://mkradar.com/mortal-kombat-x-turnir
+mkx_tourn,Mortal Kombat X Tournament (1R),johnny_cage,Джонни Кейдж,Johnny Cage,35930,18223,50.7,35519,15788,44.4,6.3,71449,47.6,,29.8,28.8,13.7,https://mkradar.com/mortal-kombat-x-turnir
+mkx_tourn,Mortal Kombat X Tournament (1R),jax,Джакс,Jax,37901,21547,56.9,37905,19392,51.2,5.7,75806,54.0,,26.6,32.5,11.7,https://mkradar.com/mortal-kombat-x-turnir
+mkx_tourn,Mortal Kombat X Tournament (1R),scorpion,Скорпион,Scorpion,35006,17075,48.8,35145,15327,43.6,5.2,70151,46.2,,28.3,32.8,11.1,https://mkradar.com/mortal-kombat-x-turnir
+mkx_tourn,Mortal Kombat X Tournament (1R),ermac,Эрмак,Ermac,37081,19906,53.7,36944,18220,49.3,4.4,74025,51.5,,33.2,26.6,12.0,https://mkradar.com/mortal-kombat-x-turnir
+mkx_tourn,Mortal Kombat X Tournament (1R),kenshi,Кенши,Kenshi,35315,17187,48.7,35091,15586,44.4,4.3,70406,46.5,,28.5,30.3,13.3,https://mkradar.com/mortal-kombat-x-turnir
+mkx_tourn,Mortal Kombat X Tournament (1R),liu_kang,Лю Кенг,Liu Kang,37252,20400,54.8,37699,19274,51.1,3.7,74951,52.9,,26.8,34.4,8.2,https://mkradar.com/mortal-kombat-x-turnir
+mkx_tourn,Mortal Kombat X Tournament (1R),sub_zero,Саб-Зиро,Sub-Zero,35045,16949,48.4,35588,16036,45.1,3.3,70633,46.7,,28.2,30.5,14.0,https://mkradar.com/mortal-kombat-x-turnir
+mkx_tourn,Mortal Kombat X Tournament (1R),raiden,Райдэн,Raiden,34732,16172,46.6,34611,14993,43.3,3.3,69343,44.9,,29.6,32.6,11.7,https://mkradar.com/mortal-kombat-x-turnir
+mkx_tourn,Mortal Kombat X Tournament (1R),kung_lao,Кунг Лао,Kung Lao,34958,15896,45.5,34224,15048,44.0,1.5,69182,44.7,,27.7,30.9,10.2,https://mkradar.com/mortal-kombat-x-turnir
+mkx_tourn,Mortal Kombat X Tournament (1R),kitana,Китана,Kitana,34427,15661,45.5,34643,15584,45.0,0.5,69070,45.2,,30.3,30.0,14.5,https://mkradar.com/mortal-kombat-x-turnir
